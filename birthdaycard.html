@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>a giftcard! :o</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      background: linear-gradient(135deg, #ffe6f2, #ffd6e8, #fff0fb);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      border-radius: 30px;
+      box-shadow: 0 0 20px rgba(255, 150, 200, 0.3);
+      width: 90%;
+      max-width: 450px;
+      text-align: center;
+      padding: 25px;
+      border: 4px solid #ffb5d2;
+      position: relative;
+    }
+
+    h1 {
+      color: #ff7fbf;
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .ribbon {
+      width: 100px;
+      position: absolute;
+      top: -55px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 16px;
+      color: #ff69b4;
+      line-height: 1.4;
+      display: none;
+      white-space: pre-line;
+    }
+
+    .unwrap-btn {
+      background: #ff91c8;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 25px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 15px;
+    }
+
+    .unwrap-btn:hover {
+      background: #ff7ab8;
+      transform: scale(1.05);
+    }
+
+    .melody-img {
+      width: 140px;
+    }
+
+    .sparkles {
+      position: absolute;
+      width: 80px;
+      top: -25px;
+      right: -20px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="ribbon" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTNtZGNkdDExZzdzNjNscDZsZHVia2kycGpwOWptOWV1YTg3bmJtdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/A3PTjKLwPRbto7cBHW/giphy.gif" alt="Bow Ribbon" />
+    
+    <h1>a gift card! :o</h1>
+
+    <button class="unwrap-btn" onclick="unwrapMessage()">Unwrap 🎁</button>
+
+    <p id="message">HAPPY 15TH BIRTHDAY DEEE!! <3
+
+It’s already been 5 months since we first met that one night in that random Valorant game. A lot has happened since then, but if there is one thing that I'm sure of it's that these last 5 months are the months I've gotten to know such an amazing heart that belongs to the most beautiful person I know.
+
+The gifts I prepared for you won't truly fully encapsulate how much you really mean to me, but I hope it does show even just a little of that.
+
+I hope you enjoy your birthday Dee! You deserve nothing but the world. I love you! <33</p>
+  </div>
+
+  <script>
+    function unwrapMessage() {
+      const msg = document.getElementById("message");
+      msg.style.display = "block";
+    }
+  </script>
+</body>
+</html>
