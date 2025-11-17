@@ -51,7 +51,7 @@
       white-space: pre-line;
     }
 
-    .unwrap-btn {
+    .unwrap-btn, .video-btn {
       background: #ff91c8;
       border: none;
       padding: 12px 22px;
@@ -63,27 +63,27 @@
       margin-top: 15px;
     }
 
-    .unwrap-btn:hover {
+    .unwrap-btn:hover, .video-btn:hover {
       background: #ff7ab8;
       transform: scale(1.05);
     }
 
-    .melody-img {
-      width: 140px;
+    .video-container {
+      margin-top: 20px;
+      display: none;
     }
 
-    .sparkles {
-      position: absolute;
-      width: 80px;
-      top: -25px;
-      right: -20px;
-      opacity: 0.8;
+    iframe {
+      width: 100%;
+      height: 230px;
+      border-radius: 15px;
+      border: none;
     }
   </style>
 </head>
 <body>
   <div class="card">
-    <img class="ribbon" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTNtZGNkdDExZzdzNjNscDZsZHVia2kycGpwOWptOWV1YTg3bmJtdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/A3PTjKLwPRbto7cBHW/giphy.gif" alt="Bow Ribbon" />
+    <img class="ribbon" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTNtZGNkdDExZzdzNjNscDZsZHVia2kycGpwOWptOWV1YTg3bmJtdCZlcD12MV9naWZzX3NlYXJjaCZjdT1n/A3PTjKLwPRbto7cBHW/giphy.gif" alt="Bow Ribbon" />
     
     <h1>a gift card! :o</h1>
 
@@ -96,12 +96,30 @@ It’s already been 5 months since we first met that one night in that random Va
 The gifts I prepared for you won't truly fully encapsulate how much you really mean to me, but I hope it does show even just a little of that.
 
 I hope you enjoy your birthday Dee! You deserve nothing but the world. I love you! <33</p>
+
+    <!-- VIDEO BUTTON -->
+    <button class="video-btn" onclick="showVideo()">Watch this 🎬</button>
+
+    <!-- HIDDEN VIDEO -->
+    <div class="video-container" id="video">
+      <iframe 
+        src="https://www.youtube.com/embed/ZH6M5ElPc7s?si=RwLKG3RX5ozhSTiO"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+
   </div>
 
   <script>
     function unwrapMessage() {
       const msg = document.getElementById("message");
       msg.style.display = "block";
+    }
+
+    function showVideo() {
+      const vid = document.getElementById("video");
+      vid.style.display = "block";
     }
   </script>
 </body>
